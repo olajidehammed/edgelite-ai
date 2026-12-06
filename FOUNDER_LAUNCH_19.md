@@ -1,0 +1,9 @@
+# Founder Launch 19 — private beta checkpoint (2026-12-06)
+
+Local landing page, beta guide, commercial plan and unsent outreach drafts are prepared. The website wraps the unchanged five-file Readiness 18 web app under site/app/. No public hosting, authentication, registration, customer recruitment or neural validation has occurred.
+
+Recovery archive: EdgeLite_Founder_19_checkpoint.zip (SHA-256 f3e333adb0fb738f6c1123252539d4cd8341d6d88b4dd0e1e79d11d6e706e83e). Site-only archive: EdgeLite_Founder_19_site.zip (SHA-256 86bc3119b3976d13ac9ae3d3c4e36671b8263c03f7419ad559f3a93007ab392d). These files remain separate downloads, not committed here. All 16 checkpoint payload files verified. Readiness 18 rerun: 326 JS + 44 Python tests passed, 155 source files verified. Desktop/mobile injected browser smoke tests passed. Actual localhost navigation blocked by the browser environment, so service worker installation, offline relaunch and device persistence are not verified.
+
+Commercial hypothesis: training/education institutions and operational teams with recurring document access tasks. Pilot must use authorized non-sensitive content and independently authored tasks; compare actual completion with ordinary search. No verified market demand, customer contracts or revenue. Before public deployment, verify name availability, licensing and content rights; use access-controlled HTTPS for private beta. Never expose founder files or optional Python semantic service to the internet.
+
+Next: preserve complete current source outside this conversation; test the local preview, physical Android offline operation and real ONNX model; recruit five users and two potential institutional buyers. Do not treat regression tests as customer accuracy.
