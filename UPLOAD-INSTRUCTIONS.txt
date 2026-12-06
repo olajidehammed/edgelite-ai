@@ -1,0 +1,6 @@
+Create each file at the following repository path using GitHub Add file > Create new file, copying the entire content of the matching visible file:
+engine.test.js -> tests/engine.test.js
+local-model.test.js -> tests/local-model.test.js
+tests.yml -> .github/workflows/tests.yml
+gitignore.txt -> .gitignore
+Do not upload these four files to the repository root without the specified paths.
