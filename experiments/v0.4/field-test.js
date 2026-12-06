@@ -1,0 +1,4 @@
+const test=require('node:test');const assert=require('node:assert/strict');const {createPilot}=require('./pilot');const ask=createPilot(require('./pack.json'));
+for(const [question,id] of [['How long is the undergraduate book loan?','K4'],['What time does the library close on Saturday?','K8'],['How can I join the library network?','K7']])test(question,()=>assert.equal(ask(question).doc?.id,id));
+for(const question of ['How do I borrow books for five months?','Can I get a replacement library card for free?','How do I connect to a neighbour’s WiFi?','How do I borrow books for 8 weeks?','Can I get a free transcript?','How do I access another university wifi?','', 'x'.repeat(501)])test(question||'empty input',()=>assert.equal(ask(question).status,'no_match'));
+test('topic not labeled verified answer',()=>assert.equal(ask('I lost my phone').status,'related'));
