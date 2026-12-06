@@ -1,0 +1,4 @@
+[
+  {"id":"SAMPLE-01","title":"Equipment checkout","text":"Record the equipment ID and checkout time in the authorized register.","keywords":"borrow tools register"},
+  {"id":"SAMPLE-02","title":"Equipment return","text":"Record the return time and report any missing components.","keywords":"return tools missing"}
+]

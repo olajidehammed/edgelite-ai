@@ -1,0 +1,16 @@
+const test=require('node:test');const assert=require('node:assert/strict');const E=require('../engine.js');const e=E.createEngine();
+for(const [q,id] of [['damaged package','OPS-02'],['stock count discrepancy','OPS-04'],['incorrect delivery address','OPS-07'],['battery low','OPS-08'],['customer complaint','OPS-06'],['offline record keeping','OPS-03'],['shift handover','OPS-05'],['delivery confirmation','OPS-01']])test(q,()=>assert.equal(e.search(q).results[0].id,id));
+test('unrelated question abstains',()=>assert.equal(e.search('quantum mechanics black holes').status,'no_match'));
+test('empty question abstains',()=>assert.equal(e.search('   ').status,'no_match'));
+test('ambiguous question returns candidates',()=>{const r=E.createEngine([{id:'1',title:'printer',text:'paper'},{id:'2',title:'printer',text:'ink'}]).search('printer');assert.equal(r.status,'ambiguous');assert.equal(r.results.length,2)});
+test('duplicate pack IDs rejected',()=>assert.throws(()=>E.validatePack([E.demo[0],E.demo[0]])));
+test('invalid record rejected',()=>assert.throws(()=>E.validatePack([{id:'x',title:'',text:'y'}])));
+test('custom pack supported',()=>assert.equal(E.createEngine([{id:'x',title:'Banana',text:'Yellow fruit'}]).search('banana').results[0].id,'x'));
+test('offline always local',()=>assert.equal(E.route({connection:'offline',ramGB:8,battery:90,cloudAllowed:true}).mode,'local_retrieval'));
+test('low RAM local',()=>assert.equal(E.route({connection:'online',ramGB:2,battery:90,cloudAllowed:true}).mode,'local_retrieval'));
+test('low battery local',()=>assert.equal(E.route({connection:'online',ramGB:8,battery:10,cloudAllowed:true}).mode,'local_retrieval'));
+test('no cloud consent local',()=>assert.equal(E.route({connection:'online',ramGB:8,battery:90}).mode,'local_retrieval'));
+test('unknown RAM local',()=>assert.equal(E.route({connection:'online',battery:90,cloudAllowed:true}).mode,'local_retrieval'));
+test('limited connectivity candidate',()=>assert.equal(E.route({connection:'limited',ramGB:4,battery:90,cloudAllowed:true}).mode,'compact_cloud_candidate'));
+test('online hybrid candidate',()=>assert.equal(E.route({connection:'online',ramGB:4,battery:90,cloudAllowed:true}).mode,'hybrid_candidate'));
+test('invalid battery rejected',()=>assert.throws(()=>E.route({battery:101})));
