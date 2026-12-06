@@ -14,3 +14,9 @@ test('unknown RAM local',()=>assert.equal(E.route({connection:'online',battery:9
 test('limited connectivity candidate',()=>assert.equal(E.route({connection:'limited',ramGB:4,battery:90,cloudAllowed:true}).mode,'compact_cloud_candidate'));
 test('online hybrid candidate',()=>assert.equal(E.route({connection:'online',ramGB:4,battery:90,cloudAllowed:true}).mode,'hybrid_candidate'));
 test('invalid battery rejected',()=>assert.throws(()=>E.route({battery:101})));
+for(const [q,id] of [['my shipment arrived crushed','OPS-02'],['client dissatisfied','OPS-06'],['handing over shifts','OPS-05'],['stocktake difference','OPS-04'],['my parcel is torn','OPS-02']])test('demo paraphrase: '+q,()=>assert.equal(e.search(q).results[0]?.id,id));
+test('baseline remains available',()=>assert.equal(E.createBaselineEngine().search('my shipment arrived crushed').status,'no_match'));
+test('demo aliases are off for custom packs by default',()=>assert.equal(E.createEngine([{id:'x',title:'package',text:'Shipping container'}]).search('shipment').status,'no_match'));
+test('custom aliases can be explicitly enabled',()=>assert.equal(E.createEngine([{id:'x',title:'package',text:'Shipping container'}],{domainAliases:true}).search('shipment').results[0].id,'x'));
+test('query evidence is returned',()=>assert.ok(e.search('client dissatisfied').results[0].matchedTerms.includes('customer')));
+test('reject overlong query',()=>assert.throws(()=>e.search('a'.repeat(2001))));

@@ -1,0 +1,357 @@
+{
+  "note": "Developer-authored synthetic smoke benchmark; examples overlap with alias development and tests. Not held out. Top-1 measures retrieval, not answer correctness. Ambiguous top-1 is counted as a hit if its first record matches.",
+  "summary": {
+    "v01": {
+      "answerable": 21,
+      "correctTop": 15,
+      "unanswerable": 7,
+      "abstained": 5,
+      "wrongOrAmbiguous": 6
+    },
+    "v02": {
+      "answerable": 21,
+      "correctTop": 20,
+      "unanswerable": 7,
+      "abstained": 5,
+      "wrongOrAmbiguous": 1
+    }
+  },
+  "rows": [
+    {
+      "query": "damaged package",
+      "expected": "OPS-02",
+      "v01": {
+        "status": "match",
+        "top": "OPS-02"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-02"
+      }
+    },
+    {
+      "query": "stock count discrepancy",
+      "expected": "OPS-04",
+      "v01": {
+        "status": "match",
+        "top": "OPS-04"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-04"
+      }
+    },
+    {
+      "query": "incorrect delivery address",
+      "expected": "OPS-07",
+      "v01": {
+        "status": "match",
+        "top": "OPS-07"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-07"
+      }
+    },
+    {
+      "query": "battery low",
+      "expected": "OPS-08",
+      "v01": {
+        "status": "match",
+        "top": "OPS-08"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-08"
+      }
+    },
+    {
+      "query": "customer complaint",
+      "expected": "OPS-06",
+      "v01": {
+        "status": "match",
+        "top": "OPS-06"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-06"
+      }
+    },
+    {
+      "query": "offline record keeping",
+      "expected": "OPS-03",
+      "v01": {
+        "status": "match",
+        "top": "OPS-03"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-03"
+      }
+    },
+    {
+      "query": "shift handover",
+      "expected": "OPS-05",
+      "v01": {
+        "status": "match",
+        "top": "OPS-05"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-05"
+      }
+    },
+    {
+      "query": "delivery confirmation",
+      "expected": "OPS-01",
+      "v01": {
+        "status": "match",
+        "top": "OPS-01"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-01"
+      }
+    },
+    {
+      "query": "my shipment arrived crushed",
+      "expected": "OPS-02",
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-02"
+      }
+    },
+    {
+      "query": "client dissatisfied",
+      "expected": "OPS-06",
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-06"
+      }
+    },
+    {
+      "query": "destination mistaken",
+      "expected": "OPS-07",
+      "v01": {
+        "status": "match",
+        "top": "OPS-07"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-07"
+      }
+    },
+    {
+      "query": "device power running low",
+      "expected": "OPS-08",
+      "v01": {
+        "status": "match",
+        "top": "OPS-08"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-08"
+      }
+    },
+    {
+      "query": "network disconnected",
+      "expected": "OPS-03",
+      "v01": {
+        "status": "match",
+        "top": "OPS-03"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-03"
+      }
+    },
+    {
+      "query": "inventory quantity mismatch",
+      "expected": "OPS-04",
+      "v01": {
+        "status": "match",
+        "top": "OPS-04"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-04"
+      }
+    },
+    {
+      "query": "receiver signed delivery proof",
+      "expected": "OPS-01",
+      "v01": {
+        "status": "match",
+        "top": "OPS-01"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-01"
+      }
+    },
+    {
+      "query": "handing over shifts",
+      "expected": "OPS-05",
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-05"
+      }
+    },
+    {
+      "query": "what happens if the box is dented",
+      "expected": "OPS-02",
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-02"
+      }
+    },
+    {
+      "query": "my parcel is torn",
+      "expected": "OPS-02",
+      "v01": {
+        "status": "ambiguous",
+        "top": "OPS-01"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-02"
+      }
+    },
+    {
+      "query": "buyer unhappy",
+      "expected": "OPS-06",
+      "v01": {
+        "status": "match",
+        "top": "OPS-06"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-06"
+      }
+    },
+    {
+      "query": "stocktake difference",
+      "expected": "OPS-04",
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-04"
+      }
+    },
+    {
+      "query": "network unavailable",
+      "expected": "OPS-03",
+      "v01": {
+        "status": "match",
+        "top": "OPS-03"
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "quantum mechanics black holes",
+      "expected": null,
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "recipe for soup",
+      "expected": null,
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "where is nearest hospital",
+      "expected": null,
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "capital of Nigeria",
+      "expected": null,
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "How to repair a broken phone",
+      "expected": null,
+      "v01": {
+        "status": "no_match",
+        "top": null
+      },
+      "v02": {
+        "status": "no_match",
+        "top": null
+      }
+    },
+    {
+      "query": "What is the price of a damaged package?",
+      "expected": null,
+      "v01": {
+        "status": "match",
+        "top": "OPS-02"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-02"
+      }
+    },
+    {
+      "query": "customer refund amount",
+      "expected": null,
+      "v01": {
+        "status": "match",
+        "top": "OPS-06"
+      },
+      "v02": {
+        "status": "match",
+        "top": "OPS-06"
+      }
+    }
+  ]
+}

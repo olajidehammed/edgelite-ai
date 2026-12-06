@@ -1,32 +1,30 @@
-# EdgeLite v0.1 — engineering baseline
+# EdgeLite v0.2 — offline retrieval experiment
 
-Goal: explore useful computing under connectivity, memory and cost constraints. First experiment: offline retrieval of fictional logistics procedures. This is not a language model or validated commercial product.
+Goal: investigate useful computing under connectivity, memory and cost constraints. The demo uses invented logistics procedures. It is not a generative AI model, a validated product, or real operational guidance.
 
 ## Try it
-Open `index.html` directly in a current browser. No server, internet, account or API key required. Disconnect Wi-Fi and repeat a query. All data stays in the page; imported data is not persisted. Resource selections are simulations, not device sensors. Future cloud routes are labels only. No actual cloud access exists.
+Open `index.html` in a current browser. No network, server, API key or paid dependency is needed. Switch between v0.1 and v0.2 using the retrieval method menu. Try `my shipment arrived crushed`, `client dissatisfied`, `quantum mechanics black holes`, and `customer refund amount`. The last exposes an unresolved false match. Verify source records rather than treating retrieval as an answer. Imported data remains in memory until reset or closure. Resource modes are simulated, never actual cloud calls or sensor readings.
 
-Try: `What if a package is damaged?`, `No internet connection`, and `quantum mechanics black holes`. The last should abstain. The search engine is a keyword baseline, not a semantic model; it can make false matches and miss paraphrases. No safety-critical or sensitive data should be used in the prototype.
+## Architecture
+`engine.js` retains the original baseline as `createBaselineEngine` and introduces an inverted index with BM25-style term ranking, title/keyword weighting, lexical overlap gating and a small manually authored English alias vocabulary. Aliases are enabled for the fictional demo only by default; custom packs must explicitly opt in via `domainAliases: true`. This is not embedding-based semantic search. Coverage and rank scores are not probabilities. Search may miss paraphrases, mishandle negation and return topical but non-answering records.
 
 ## Development
-Node.js 22 or newer recommended. No third-party packages needed.
+Node.js 22 recommended; no third-party packages required.
 
 ```
 node build.js
 node --test tests/*.test.js
+node benchmark.js
 ```
 
-`engine.js` contains retrieval and simulated resource routing. `template.html` is the UI. `build.js` bundles both into a standalone `index.html`. Tests are in `tests/`. A GitHub Actions workflow is provided, not yet activated. The engine tests were run with Node 22 in the development environment. An offline Chromium DOM smoke test passed with HTML injected at a 390 px viewport, including sample search, abstention and custom pack import. Direct file navigation was blocked by the development environment policy; direct file opening and physical handset testing remain outstanding.
+`template.html` and `engine.js` are bundled into `index.html`. The GitHub Actions workflow runs unit tests. `sample-pack.json` illustrates the pack format (array of unique string ids, title, text, optional keywords). Only import content you are authorized to use. No sensitive or safety-critical data in this prototype.
 
-Knowledge pack JSON is an array of records, each with unique string `id`, string `title`, string `text`, optional string `keywords`. Example: `sample-pack.json`. Only import content you have permission to use. The demo pack is invented, not an actual organization's policy.
+## Results
+32/32 automated tests passed locally using Node 22. Offline Chromium smoke test passed at a 390 px viewport with HTML injected into the page: indexed search, baseline switch, abstention, pack import, reset. Actual file opening and physical Android testing remain unverified. GitHub workflow execution is not verified.
 
-## Bug reporting
-Record version, device/OS/browser, network state, exact steps, expected vs actual result, and reproducibility. Do not include confidential content. Add a failing test before fixing the root cause, run all tests, rebuild the HTML, and verify on device.
+The 28-case synthetic development benchmark contains 21 answerable and seven unanswerable queries. Baseline top-1: 15/21; indexed top-1: 20/21. Both abstained on 5/7 unanswerable queries. Two near-topic false matches persist in both methods; v0.2 misses `network unavailable`. These developer-authored examples overlap with vocabulary development and tests, so results are not independent and cannot demonstrate real-world accuracy. Ambiguous first-ranked correct records count toward top-1; top-1 is not answer correctness. See `benchmark-results.json` for each case.
 
-## Next experiments
-1. Interview prospective frontline teams before choosing an industry.
-2. Collect authorized manuals and an independently labeled set of realistic, paraphrased and unanswerable questions.
-3. Compare keyword baseline, BM25 and compact embedding search; measure hit@1, abstention precision/recall, latency, memory, storage, and transfer size on actual phones.
-4. Evaluate a small licensed model through llama.cpp or LiteRT-LM only after checking hardware, model license, and task quality. Compare against offline competitors. No claims of superior performance yet.
-5. Gate expansion on observed customer value and device measurements.
+## Bug reporting and next gate
+Record version, device/OS/browser, connection state, reproducible steps, expected and actual result. Exclude private data. Add a regression test, fix on a branch, run tests, rebuild HTML. Next: recruit a potential user, obtain an authorized pack and independently labeled questions; measure retrieval accuracy, false matches, memory, latency and battery on physical devices. Then assess a small licensed embedding or generative model against this baseline. Do not claim AI superiority without evidence.
 
-Working name is not trademark cleared. No license selected yet; do not assume open-source licensing or distribute confidential packs.
+Working name is not trademark cleared; no license selected. Keep repository private until licensing is decided.

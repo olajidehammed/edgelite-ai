@@ -1,0 +1,10 @@
+'use strict';
+const E=require('./engine');
+const cases=[
+['damaged package','OPS-02'],['stock count discrepancy','OPS-04'],['incorrect delivery address','OPS-07'],['battery low','OPS-08'],['customer complaint','OPS-06'],['offline record keeping','OPS-03'],['shift handover','OPS-05'],['delivery confirmation','OPS-01'],
+['my shipment arrived crushed','OPS-02'],['client dissatisfied','OPS-06'],['destination mistaken','OPS-07'],['device power running low','OPS-08'],['network disconnected','OPS-03'],['inventory quantity mismatch','OPS-04'],['receiver signed delivery proof','OPS-01'],['handing over shifts','OPS-05'],['what happens if the box is dented','OPS-02'],['my parcel is torn','OPS-02'],['buyer unhappy','OPS-06'],['stocktake difference','OPS-04'],['network unavailable','OPS-03'],
+['quantum mechanics black holes',null],['recipe for soup',null],['where is nearest hospital',null],['capital of Nigeria',null],['How to repair a broken phone',null],['What is the price of a damaged package?',null],['customer refund amount',null]];
+const engines=[E.createBaselineEngine(),E.createEngine()];
+const rows=cases.map(([query,expected])=>({query,expected,...Object.fromEntries(engines.map((e,i)=>{const r=e.search(query);return ['v0'+(i+1),{status:r.status,top:r.results[0]?.id??null}]}))}));
+const summary=Object.fromEntries(['v01','v02'].map(k=>[k,{answerable:rows.filter(r=>r.expected!==null).length,correctTop:rows.filter(r=>r.expected!==null&&r[k].top===r.expected).length,unanswerable:rows.filter(r=>r.expected===null).length,abstained:rows.filter(r=>r.expected===null&&r[k].status==='no_match').length,wrongOrAmbiguous:rows.filter(r=>r.expected!==null&&(r[k].top!==r.expected||r[k].status==='ambiguous')).length}]));
+console.log(JSON.stringify({note:'Developer-authored synthetic smoke benchmark; examples overlap with alias development and tests. Not held out. Top-1 measures retrieval, not answer correctness. Ambiguous top-1 is counted as a hit if its first record matches.',summary,rows},null,2));
