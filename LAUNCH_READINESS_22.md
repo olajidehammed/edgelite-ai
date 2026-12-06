@@ -1,0 +1,8 @@
+# Launch readiness 22 (2026-12-06)
+Release Candidate 21 unchanged; archive SHA-256 8c77e8d752c981e6b59fcaa02f1bd10c5f9e644bb284488311930cd664a25695, 186/186 payloads freshly verified. No new regression run; previous full suite 381/381.
+
+Brand risk: edgeLite (https://edge-lite.com/) develops embedded AI for resource-constrained devices; SOUNDHOUND EDGELITE US trademark assignment record (https://assignmentcenter.uspto.gov/search/trademark/reelFrameDetail%3FreelFrame%3D8667-0726). Recommend internal codename only until distinctive alternative and formal Nigerian/target-market clearance. No finding of infringement, rename, registration or public launch.
+
+Direct dependency review: browser beta ships no Python wheels/model weights. pypdf 5.9.0 BSD-3-Clause; build Pillow 12.3.0 MIT-CMU; optional NumPy 2.3.5 BSD-style core and bundled notices; ONNX Runtime upstream MIT; tokenizers upstream Apache-2.0. Exact pinned Xenova/all-MiniLM-L6-v2 revision cb3d680149bf9a3209564e1b27ab3bb355b65707 marked Apache-2.0 (https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/cb3d680149bf9a3209564e1b27ab3bb355b65707). Full version/transitive notices, provenance, ownership, security and legal review pending. UI pack has ten entries referencing three university pages; reuse permission and endorsement not established. Prefer synthetic pack for external pilot until rights checked.
+
+Full local audit: EdgeLite_Launch_Readiness_22.md SHA-256 029c83866f79ead11fee13337eeeb5e6904df7827665860408f3f26f4c5b6312. Not uploaded here. Next: choose and screen brand alternatives; synthetic pilot pack; actual physical Android and ONNX validation remain pending. Do not publish recovery archive.
