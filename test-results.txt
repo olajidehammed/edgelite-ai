@@ -2,201 +2,273 @@ TAP version 13
 # Subtest: damaged package
 ok 1 - damaged package
   ---
-  duration_ms: 1.700082
+  duration_ms: 1.054312
   type: 'test'
   ...
 # Subtest: stock count discrepancy
 ok 2 - stock count discrepancy
   ---
-  duration_ms: 0.222674
+  duration_ms: 0.152319
   type: 'test'
   ...
 # Subtest: incorrect delivery address
 ok 3 - incorrect delivery address
   ---
-  duration_ms: 0.529896
+  duration_ms: 0.178108
   type: 'test'
   ...
 # Subtest: battery low
 ok 4 - battery low
   ---
-  duration_ms: 0.254111
+  duration_ms: 0.145719
   type: 'test'
   ...
 # Subtest: customer complaint
 ok 5 - customer complaint
   ---
-  duration_ms: 0.149554
+  duration_ms: 0.077516
   type: 'test'
   ...
 # Subtest: offline record keeping
 ok 6 - offline record keeping
   ---
-  duration_ms: 0.409795
+  duration_ms: 0.084066
   type: 'test'
   ...
 # Subtest: shift handover
 ok 7 - shift handover
   ---
-  duration_ms: 0.149815
+  duration_ms: 0.087251
   type: 'test'
   ...
 # Subtest: delivery confirmation
 ok 8 - delivery confirmation
   ---
-  duration_ms: 0.26667
+  duration_ms: 0.071027
   type: 'test'
   ...
 # Subtest: unrelated question abstains
 ok 9 - unrelated question abstains
   ---
-  duration_ms: 0.477217
+  duration_ms: 0.231918
   type: 'test'
   ...
 # Subtest: empty question abstains
 ok 10 - empty question abstains
   ---
-  duration_ms: 0.57249
+  duration_ms: 0.282534
   type: 'test'
   ...
 # Subtest: ambiguous question returns candidates
 ok 11 - ambiguous question returns candidates
   ---
-  duration_ms: 7.803354
+  duration_ms: 6.291691
   type: 'test'
   ...
 # Subtest: duplicate pack IDs rejected
 ok 12 - duplicate pack IDs rejected
   ---
-  duration_ms: 0.502915
+  duration_ms: 0.234231
   type: 'test'
   ...
 # Subtest: invalid record rejected
 ok 13 - invalid record rejected
   ---
-  duration_ms: 0.320842
+  duration_ms: 0.980902
   type: 'test'
   ...
 # Subtest: custom pack supported
 ok 14 - custom pack supported
   ---
-  duration_ms: 1.511008
+  duration_ms: 0.109034
   type: 'test'
   ...
 # Subtest: offline always local
 ok 15 - offline always local
   ---
-  duration_ms: 0.184607
+  duration_ms: 0.109044
   type: 'test'
   ...
 # Subtest: low RAM local
 ok 16 - low RAM local
   ---
-  duration_ms: 0.101383
+  duration_ms: 0.064727
   type: 'test'
   ...
 # Subtest: low battery local
 ok 17 - low battery local
   ---
-  duration_ms: 0.144838
+  duration_ms: 0.053109
   type: 'test'
   ...
 # Subtest: no cloud consent local
 ok 18 - no cloud consent local
   ---
-  duration_ms: 0.069664
+  duration_ms: 0.051778
   type: 'test'
   ...
 # Subtest: unknown RAM local
 ok 19 - unknown RAM local
   ---
-  duration_ms: 0.102745
+  duration_ms: 0.058037
   type: 'test'
   ...
 # Subtest: limited connectivity candidate
 ok 20 - limited connectivity candidate
   ---
-  duration_ms: 0.059569
+  duration_ms: 0.050035
   type: 'test'
   ...
 # Subtest: online hybrid candidate
 ok 21 - online hybrid candidate
   ---
-  duration_ms: 0.047512
+  duration_ms: 0.094092
   type: 'test'
   ...
 # Subtest: invalid battery rejected
 ok 22 - invalid battery rejected
   ---
-  duration_ms: 0.103035
+  duration_ms: 0.077876
   type: 'test'
   ...
 # Subtest: demo paraphrase: my shipment arrived crushed
 ok 23 - demo paraphrase: my shipment arrived crushed
   ---
-  duration_ms: 0.081413
+  duration_ms: 0.075523
   type: 'test'
   ...
 # Subtest: demo paraphrase: client dissatisfied
 ok 24 - demo paraphrase: client dissatisfied
   ---
-  duration_ms: 0.044086
+  duration_ms: 0.043776
   type: 'test'
   ...
 # Subtest: demo paraphrase: handing over shifts
 ok 25 - demo paraphrase: handing over shifts
   ---
-  duration_ms: 0.037035
+  duration_ms: 0.036345
   type: 'test'
   ...
 # Subtest: demo paraphrase: stocktake difference
 ok 26 - demo paraphrase: stocktake difference
   ---
-  duration_ms: 0.033
+  duration_ms: 0.032138
   type: 'test'
   ...
 # Subtest: demo paraphrase: my parcel is torn
 ok 27 - demo paraphrase: my parcel is torn
   ---
-  duration_ms: 0.03336
+  duration_ms: 0.032609
   type: 'test'
   ...
 # Subtest: baseline remains available
 ok 28 - baseline remains available
   ---
-  duration_ms: 0.582274
+  duration_ms: 0.441994
   type: 'test'
   ...
 # Subtest: demo aliases are off for custom packs by default
 ok 29 - demo aliases are off for custom packs by default
   ---
-  duration_ms: 0.087331
+  duration_ms: 0.082114
   type: 'test'
   ...
 # Subtest: custom aliases can be explicitly enabled
 ok 30 - custom aliases can be explicitly enabled
   ---
-  duration_ms: 0.16663
+  duration_ms: 0.139819
   type: 'test'
   ...
 # Subtest: query evidence is returned
 ok 31 - query evidence is returned
   ---
-  duration_ms: 0.155714
+  duration_ms: 0.122354
   type: 'test'
   ...
 # Subtest: reject overlong query
 ok 32 - reject overlong query
   ---
-  duration_ms: 0.079038
+  duration_ms: 0.073481
   type: 'test'
   ...
-1..32
-# tests 32
+# Subtest: retrieval fallback by default
+ok 33 - retrieval fallback by default
+  ---
+  duration_ms: 1.036806
+  type: 'test'
+  ...
+# Subtest: generation retains provenance and warning
+ok 34 - generation retains provenance and warning
+  ---
+  duration_ms: 0.26013
+  type: 'test'
+  ...
+# Subtest: unrelated question never calls model
+ok 35 - unrelated question never calls model
+  ---
+  duration_ms: 0.301503
+  type: 'test'
+  ...
+# Subtest: ambiguous match never calls model
+ok 36 - ambiguous match never calls model
+  ---
+  duration_ms: 0.216595
+  type: 'test'
+  ...
+# Subtest: model abstention no answer
+ok 37 - model abstention no answer
+  ---
+  duration_ms: 0.368523
+  type: 'test'
+  ...
+# Subtest: model crash preserves sources
+ok 38 - model crash preserves sources
+  ---
+  duration_ms: 0.37282
+  type: 'test'
+  ...
+# Subtest: long source skips model
+ok 39 - long source skips model
+  ---
+  duration_ms: 0.309294
+  type: 'test'
+  ...
+# Subtest: adapter uses only fixed loopback endpoint and bounded generation
+ok 40 - adapter uses only fixed loopback endpoint and bounded generation
+  ---
+  duration_ms: 0.487111
+  type: 'test'
+  ...
+# Subtest: adapter rejects non-200
+ok 41 - adapter rejects non-200
+  ---
+  duration_ms: 0.630075
+  type: 'test'
+  ...
+# Subtest: adapter rejects malformed response
+ok 42 - adapter rejects malformed response
+  ---
+  duration_ms: 0.390256
+  type: 'test'
+  ...
+# Subtest: adapter recognizes model abstention
+ok 43 - adapter recognizes model abstention
+  ---
+  duration_ms: 0.248964
+  type: 'test'
+  ...
+# Subtest: real HTTP loopback integration using simulated inference server
+ok 44 - real HTTP loopback integration using simulated inference server
+  ---
+  duration_ms: 48.043132
+  type: 'test'
+  ...
+1..44
+# tests 44
 # suites 0
-# pass 32
+# pass 44
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 120.13783
+# duration_ms 110.972954

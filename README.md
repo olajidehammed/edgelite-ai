@@ -28,3 +28,32 @@ The 28-case synthetic development benchmark contains 21 answerable and seven una
 Record version, device/OS/browser, connection state, reproducible steps, expected and actual result. Exclude private data. Add a regression test, fix on a branch, run tests, rebuild HTML. Next: recruit a potential user, obtain an authorized pack and independently labeled questions; measure retrieval accuracy, false matches, memory, latency and battery on physical devices. Then assess a small licensed embedding or generative model against this baseline. Do not claim AI superiority without evidence.
 
 Working name is not trademark cleared; no license selected. Keep repository private until licensing is decided.
+
+# v0.3 — experimental local model integration
+
+The standalone `index.html` is intentionally unchanged from v0.2 and stays fully offline. The new Node.js command-line adapter optionally calls a separately installed llama.cpp server on IPv4 loopback only. No API key, cloud routing, or external runtime requests from this adapter. Model weights and runtime are NOT bundled. The developer environment cannot resolve Hugging Face, so real generation and hardware measurements are **pending**, not passed. The HTTP integration test uses a simulated response. This is an engineering preview, not a deployable AI assistant.
+
+## Setup (Linux / Chromebook Linux environment / Colab)
+
+Prerequisites: Node.js 22 recommended, git, CMake, C++ toolchain, curl, enough storage for the runtime build and model. CPU build can be slow. See https://github.com/ggml-org/llama.cpp for platform installation or prebuilt binaries. For a CPU build:
+
+```sh
+git clone https://github.com/ggml-org/llama.cpp.git
+cmake -S llama.cpp -B llama.cpp/build -DGGML_NATIVE=OFF -DGGML_CUDA=OFF -DLLAMA_CURL=OFF
+cmake --build llama.cpp/build --config Release --target llama-server -j 2
+curl -fL --retry 2 -o qwen2.5-0.5b-instruct-q4_k_m.gguf https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf
+./llama.cpp/build/bin/llama-server -m qwen2.5-0.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 8080 -c 2048 -ngl 0 -t 2 -np 1
+```
+
+Use another terminal in the EdgeLite project folder:
+
+```sh
+node --test tests/*.test.js
+node ask.js 'What if a package is damaged?'
+node ask.js --model 'What if a package is damaged?'
+node model-benchmark.js
+```
+
+The model call is opt-in; the original source remains available, ambiguous/no-match questions skip generation, long prompts skip generation, and model failures fall back to retrieval. A prompt asking the model to abstain does not prevent all hallucinations or prompt injection. Generated answers are explicitly unverified and must be checked against the original source. Do not use confidential or safety-critical data. No general chat, automatic resource measurements, Android integration, or demonstrated performance gain from the model yet.
+
+Model card: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF . Check upstream model/runtime licenses before distribution; no model weights are redistributed here. The included evaluation queries are development examples, not held-out data. Record model identity, runtime commit, model file checksum, hardware, latency, tokens and manually graded accuracy before comparing systems.
