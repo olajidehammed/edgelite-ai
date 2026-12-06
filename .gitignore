@@ -1,0 +1,5 @@
+*.gguf
+llama.cpp/
+model-benchmark-results.json
+node_modules/
+*.log
