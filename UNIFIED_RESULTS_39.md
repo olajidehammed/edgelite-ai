@@ -1,0 +1,9 @@
+# Imoveyra Unified Intelligence 39
+
+Founder-uploaded unified38-results.json SHA-256 159bc7ca98709da87608c82da26517defaeae0112617dbed48267ba4afac4ea6, mode REAL_UNIFIED_BROWSER_WASM. All seven checks true: core without neural download, neural install, online integrated semantic retrieval, calculation bypass, offline core restart, offline integrated semantic retrieval, close extension/core available.
+
+Verified 13 reported neural asset metadata entries: eight match previous Persistence36 metadata, five match source archive bytes. Reconstructed generated worker matches reported SHA-256 45b5c2ce4db0f09b94b929c809384a53d30cac2626c45c876cbf832b6459b70e. Core shell 78,177 bytes, neural cache 46,234,155 bytes, neural worker 3,320 bytes; sum 46,315,652 bytes, not measured transfer or disk footprint. All 26 recorded request events loopback, zero external HTTP events and page errors. Server stopped before relaunch. Eight previously prepared assets reused by preparation script, zero new downloads.
+
+Initial validator failed because strict CSP disallowed Playwright string-evaluation wait. Prior-turn correction substituted Python polling with arrow-function page.evaluate; no application CSP relaxation. Reconstructed correction syntax-checked, actual Colab script bytes not returned. Report-based validation, not an independent inference rerun. Small developer-authored smoke test, Linux Chromium only; documents reimported after restart. No Android, RAM, energy, eviction or independent accuracy validation. No production deployment or incorporation.
+
+Evidence archive Imoveyra_Unified_39_evidence.zip, SHA-256 363d7705b2b608230a2f5a5799c24e466fff5e0a1aa62134f90dca56f6f3c407, three payloads verified, not committed. Next: secure physical-device preview, test installation/relaunch and user experience, then independent field evaluation. Freeze feature additions until device testing. No product code changes during this verification.
