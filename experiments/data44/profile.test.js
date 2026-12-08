@@ -1,0 +1,15 @@
+const test=require('node:test'),a=require('node:assert/strict'),{parseCSV,profileCSV}=require('./profile');
+test('ordinary dataset',()=>{const x=profileCSV('age,group\n20,A\n30,A\n,B');a.equal(x.rows,3);a.equal(x.columns[0].missing,1);a.equal(x.columns[0].numeric.mean,25);a.equal(x.columns[1].topValues[0].count,2);});
+test('sample SD',()=>a.equal(profileCSV('x\n2\n4\n6').columns[0].numeric.sampleSD,2));
+test('quotes, escaped quotes, newlines, CRLF',()=>a.deepEqual(parseCSV('x,y\r\n"a,b","a""b"\r\n"line\n2",z').rows,[['a,b','a"b'],['line\n2','z']]));
+test('BOM and trailing newline',()=>a.equal(parseCSV('\uFEFFx\n1\n').rows.length,1));
+test('blank fields only missing',()=>{const x=profileCSV('x,y\nNA,\n0,0');a.equal(x.columns[0].missing,0);a.equal(x.columns[0].type,'text');a.equal(x.columns[1].missing,1);});
+test('duplicate headers',()=>a.throws(()=>parseCSV('x,x\n1,2')));
+test('ragged rows',()=>a.throws(()=>parseCSV('x,y\n1')));
+test('invalid quoting',()=>{a.throws(()=>parseCSV('x\n"bad'));a.throws(()=>parseCSV('x\n"a"b'));});
+test('single row SD undefined',()=>a.equal(profileCSV('x\n1').columns[0].numeric.sampleSD,null));
+test('header only',()=>a.equal(profileCSV('x').columns[0].type,'empty'));
+test('size bound',()=>a.throws(()=>parseCSV('x'.repeat(2*1024*1024+1))));
+test('nonfinite numeric treated as text',()=>a.equal(profileCSV('x\n1e999').columns[0].type,'text'));
+test('overflow stays explicit',()=>a.equal(profileCSV('x\n1e308\n-1e308').columns[0].numeric.mean,null));
+test('formula-like values are text, never executed',()=>a.equal(profileCSV('x\n=1+2').columns[0].topValues[0].value,'=1+2'));
