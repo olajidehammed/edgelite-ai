@@ -1,0 +1,17 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {parseCSV,profileCSV} from './profile.mjs';
+test('basic descriptive statistics',()=>{const x=profileCSV('age,group\n20,A\n30,B\n40,A');assert.equal(x.rows,3);assert.equal(x.columns[0].mean,30);assert.equal(x.columns[0].median,30);assert.equal(x.columns[0].sampleSD,10);assert.equal(x.columns[1].distinct,2);});
+test('missing and zero distinguished',()=>{const c=profileCSV('x\n0\n""\n2').columns[0];assert.equal(c.missing,1);assert.equal(c.mean,1);});
+test('quotes, escaped quotes, newline, BOM',()=>assert.deepEqual(parseCSV('\uFEFFx,y\r\n"a,b","c""d\nq"').records,[['a,b','c"d\nq']]));
+test('duplicate headers',()=>assert.throws(()=>parseCSV('a,a\n1,2'),/unique/));
+test('ragged rows',()=>assert.throws(()=>parseCSV('a,b\n1'),/Ragged/));
+test('unclosed quotes',()=>assert.throws(()=>parseCSV('a\n"b'),/Unclosed/));
+test('invalid quote suffix',()=>assert.throws(()=>parseCSV('a\n"b"c'),/Unexpected/));
+test('mixed values preserved as text',()=>assert.equal(profileCSV('x\n1\nNA').columns[0].type,'text'));
+test('single observation sd unavailable',()=>assert.equal(profileCSV('x\n2').columns[0].sampleSD,null));
+test('empty column',()=>assert.equal(profileCSV('a,b\n,1').columns[0].type,'empty'));
+test('header only',()=>assert.equal(profileCSV('a,b').rows,0));
+test('even median',()=>assert.equal(profileCSV('a\n1\n3').columns[0].median,2));
+test('size limit',()=>assert.throws(()=>parseCSV('x'.repeat(2097153)),/2 MiB/));
+test('row limit',()=>assert.throws(()=>parseCSV('a\n'+'1\n'.repeat(20001)),/rows/));
+test('column limit',()=>assert.throws(()=>parseCSV(Array.from({length:101},(_,i)=>i).join(',')),/columns/));
+test('large numeric overflow is explicit',()=>assert.ok(profileCSV('x\n-1e308\n1e308').columns[0].error));
