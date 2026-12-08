@@ -1,0 +1,9 @@
+# Imoveyra — Data intelligence checkpoint 45 (2026-12-08)
+
+Standalone experimental build based on Data44. No change to the deployed beta. Added explicit categorical grouping and numeric outcome selection, maximum 20 groups, group-level sample size, missingness, mean, sample SD, quartiles, median and range. Missing grouping values excluded and counted; invalid numeric values suppress affected group summaries. Unweighted descriptive analysis only; no inference or survey weights. CSV limits remain 2 MiB, 10,000 rows, 100 columns.
+
+Validation in local build session: 16/16 engine tests and 9/9 Chromium UI checks passed with simulated offline mobile viewport. No HTTP requests or JS errors observed. Direct file navigation was blocked by sandbox, so the unchanged HTML was injected into the browser context. Android hardware, actual local file opening, deployed PWA integration and performance not validated.
+
+Recovery archive: Imoveyra_Data_45_Handover.zip (22,917 bytes; SHA-256 58befa5cef396d37741d66082da1ca3866707355c6ada20a5f200e91119dbb38). Contains original Data44 HTML, new Data45 HTML (17,059 bytes), builder, testable engine, Node and Playwright tests, logs, fictional CSV, handover and checksum manifest. The archive is available to the founder for manual upload; this GitHub record is not the source backup. Upload archive separately to the private working branch. Original Pages41 ZIP remains outstanding per checkpoint43 handover.
+
+Android test: open Data45 HTML with internet disabled, load fictional fixture, ignore participant_id, set group categorical with missing code ["NA"], score numeric with ["999"], compare score by group. A: n=2 mean=3; B: n=3 mean=7, one missing; C: n=2 one missing and one invalid, no numeric summary; two rows excluded for missing group. Export JSON report. Next: validate on Android, preserve source archive, then consider categorical cross-tabulation and integration after validation.
