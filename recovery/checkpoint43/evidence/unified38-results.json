@@ -1,0 +1,122 @@
+{
+  "mode": "REAL_UNIFIED_BROWSER_WASM",
+  "checks": {
+    "core_without_neural_download": true,
+    "neural_install": true,
+    "online_integrated_semantic": true,
+    "calculation_bypass": true,
+    "offline_core_restart": true,
+    "offline_integrated_semantic": true,
+    "close_extension_core_available": true
+  },
+  "asset_manifest": {
+    "cache": "imoveyra-unified38-neural-904b9ee5e3326b18bb7dc5f7",
+    "revision": "cb3d680149bf9a3209564e1b27ab3bb355b65707",
+    "files": {
+      "vendor/transformers.min.js": {
+        "bytes": 888173,
+        "sha256": "aa5002b70e789798da263f5f99c62bd3e8fcd0c119258a493c40c180648365fa"
+      },
+      "vendor/ort-wasm-simd-threaded.jsep.mjs": {
+        "bytes": 44484,
+        "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9"
+      },
+      "vendor/LICENSE.txt": {
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "vendor/ort-wasm-simd-threaded.jsep.wasm": {
+        "bytes": 21596019,
+        "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39"
+      },
+      "models/minilm/tokenizer_config.json": {
+        "bytes": 366,
+        "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+      },
+      "models/minilm/config.json": {
+        "bytes": 650,
+        "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7"
+      },
+      "models/minilm/tokenizer.json": {
+        "bytes": 711661,
+        "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+      },
+      "models/minilm/onnx/model_quantized.onnx": {
+        "bytes": 22972370,
+        "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+      },
+      "index.html": {
+        "bytes": 864,
+        "sha256": "110364e581b84ecfee23365c77d314fd6710f3c694e69cbe8daf39f62170c90b"
+      },
+      "install.mjs": {
+        "bytes": 1935,
+        "sha256": "2b3a87652089bc246cc1b9bcdc0838da75f43d3f3fdf193a5e8207bf006d37a3"
+      },
+      "lab.mjs": {
+        "bytes": 1814,
+        "sha256": "3a059294be3d29fbfe90e947ddb5bb487d4366f533893e22d37fb29d42279c1f"
+      },
+      "ranking.mjs": {
+        "bytes": 2129,
+        "sha256": "de438f0626cb58c19c7534a3c76cf02689b602cf105f96fbfb39aa2b0d3a99a5"
+      },
+      "bridge.mjs": {
+        "bytes": 2332,
+        "sha256": "6aeed0b8f8bb3adda7f12645e98686a36e31ba9e5ad050ec4967e49ffdeea409"
+      }
+    },
+    "cached_asset_bytes": 46234155,
+    "reused": [
+      "vendor/transformers.min.js",
+      "vendor/ort-wasm-simd-threaded.jsep.mjs",
+      "vendor/LICENSE.txt",
+      "vendor/ort-wasm-simd-threaded.jsep.wasm",
+      "models/minilm/tokenizer_config.json",
+      "models/minilm/config.json",
+      "models/minilm/tokenizer.json",
+      "models/minilm/onnx/model_quantized.onnx"
+    ],
+    "downloaded": [],
+    "worker": {
+      "bytes": 3320,
+      "sha256": "45b5c2ce4db0f09b94b929c809384a53d30cac2626c45c876cbf832b6459b70e"
+    }
+  },
+  "core_shell_bytes": 78177,
+  "request_events": [
+    "http://127.0.0.1:45543/",
+    "http://127.0.0.1:45543/neural/",
+    "http://127.0.0.1:45543/neural/install.mjs",
+    "http://127.0.0.1:45543/neural/lab.mjs",
+    "http://127.0.0.1:45543/neural/bridge.mjs",
+    "http://127.0.0.1:45543/neural/vendor/transformers.min.js",
+    "http://127.0.0.1:45543/neural/ranking.mjs",
+    "http://127.0.0.1:45543/neural/models/minilm/tokenizer.json",
+    "http://127.0.0.1:45543/neural/models/minilm/tokenizer_config.json",
+    "http://127.0.0.1:45543/neural/models/minilm/config.json",
+    "http://127.0.0.1:45543/neural/models/minilm/onnx/model_quantized.onnx",
+    "http://127.0.0.1:45543/neural/vendor/ort-wasm-simd-threaded.jsep.mjs",
+    "http://127.0.0.1:45543/neural/vendor/ort-wasm-simd-threaded.jsep.wasm",
+    "http://127.0.0.1:45543/",
+    "http://127.0.0.1:45543/neural/",
+    "http://127.0.0.1:45543/neural/install.mjs",
+    "http://127.0.0.1:45543/neural/lab.mjs",
+    "http://127.0.0.1:45543/neural/bridge.mjs",
+    "http://127.0.0.1:45543/neural/vendor/transformers.min.js",
+    "http://127.0.0.1:45543/neural/ranking.mjs",
+    "http://127.0.0.1:45543/neural/models/minilm/tokenizer.json",
+    "http://127.0.0.1:45543/neural/models/minilm/tokenizer_config.json",
+    "http://127.0.0.1:45543/neural/models/minilm/config.json",
+    "http://127.0.0.1:45543/neural/models/minilm/onnx/model_quantized.onnx",
+    "http://127.0.0.1:45543/neural/vendor/ort-wasm-simd-threaded.jsep.mjs",
+    "http://127.0.0.1:45543/neural/vendor/ort-wasm-simd-threaded.jsep.wasm"
+  ],
+  "page_errors": [],
+  "server_stopped_before_relaunch": true,
+  "limitations": [
+    "Small developer-authored integration smoke test, not independent accuracy.",
+    "Linux Chromium only; no Android, memory, energy or cache eviction validation.",
+    "Library documents are imported again after restart."
+  ]
+}

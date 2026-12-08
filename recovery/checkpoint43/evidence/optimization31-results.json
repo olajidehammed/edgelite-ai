@@ -1,0 +1,3274 @@
+{
+  "mode": "REAL_PINNED_ONNX_CPU",
+  "revision": "cb3d680149bf9a3209564e1b27ab3bb355b65707",
+  "model_assets_bytes": 23684031,
+  "development_candidates": [
+    {
+      "mode": "fill",
+      "threshold": 0.25,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1",
+            "Dispatch.txt:2",
+            "Orchard.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1",
+            "Orchard.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1",
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2",
+            "Dispatch.txt:6",
+            "Orchard.txt:5"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3",
+            "Dispatch.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6",
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2",
+            "Dispatch.txt:3",
+            "Dispatch.txt:6"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fill",
+      "threshold": 0.35,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2",
+            "Dispatch.txt:3",
+            "Dispatch.txt:6"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fill",
+      "threshold": 0.45,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fill",
+      "threshold": 0.55,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "threshold": 0.25,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 4,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1",
+            "Orchard.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2",
+            "Dispatch.txt:6",
+            "Orchard.txt:5"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "threshold": 0.35,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 4,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "threshold": 0.45,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5,
+      "planned_invocations": 4,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "threshold": 0.55,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5,
+      "planned_invocations": 4,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "agreement",
+      "threshold": 0.25,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1",
+            "Orchard.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2",
+            "Dispatch.txt:6",
+            "Orchard.txt:5"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "agreement",
+      "threshold": 0.35,
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [
+            "Orchard.txt:4",
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [
+            "Orchard.txt:5"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "agreement",
+      "threshold": 0.45,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 2,
+      "unsupported_n": 4,
+      "balanced_score": 0.625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [
+            "Dispatch.txt:2"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "agreement",
+      "threshold": 0.55,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 4,
+      "unsupported_n": 4,
+      "balanced_score": 0.875,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "D01",
+          "hits": [
+            "Orchard.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D02",
+          "hits": [
+            "Orchard.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D03",
+          "hits": [
+            "Orchard.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D04",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D05",
+          "hits": [
+            "Dispatch.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D06",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "D07",
+          "hits": [
+            "Dispatch.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D08",
+          "hits": [
+            "Dispatch.txt:6"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D09",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D10",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D11",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "D12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    }
+  ],
+  "selected_on_development": {
+    "mode": "agreement",
+    "threshold": 0.55,
+    "supported_correct": 6,
+    "supported_n": 8,
+    "strict_rejected": 4,
+    "unsupported_n": 4,
+    "balanced_score": 0.875,
+    "planned_invocations": 12,
+    "rows": [
+      {
+        "id": "D01",
+        "hits": [
+          "Orchard.txt:1"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D02",
+        "hits": [
+          "Orchard.txt:2"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D03",
+        "hits": [
+          "Orchard.txt:3"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D04",
+        "hits": [],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "D05",
+        "hits": [
+          "Dispatch.txt:1"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D06",
+        "hits": [],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "D07",
+        "hits": [
+          "Dispatch.txt:3"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D08",
+        "hits": [
+          "Dispatch.txt:6"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D09",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D10",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D11",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "D12",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      }
+    ]
+  },
+  "heldout_baselines": [
+    {
+      "mode": "base",
+      "threshold": 0.45,
+      "supported_correct": 4,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.375,
+      "planned_invocations": 0,
+      "rows": [
+        {
+          "id": "H01",
+          "hits": [
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H02",
+          "hits": [],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H03",
+          "hits": [],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H04",
+          "hits": [],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H05",
+          "hits": [
+            "Community.txt:2"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H06",
+          "hits": [
+            "Community.txt:6"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H07",
+          "hits": [
+            "Community.txt:4",
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H08",
+          "hits": [
+            "Community.txt:5"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H09",
+          "hits": [
+            "Museum.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H10",
+          "hits": [
+            "Community.txt:4"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H11",
+          "hits": [
+            "Community.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H12",
+          "hits": [],
+          "correct": true,
+          "invoked": false
+        }
+      ]
+    },
+    {
+      "mode": "neural",
+      "threshold": 0.45,
+      "supported_correct": 7,
+      "supported_n": 8,
+      "strict_rejected": 3,
+      "unsupported_n": 4,
+      "balanced_score": 0.8125,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "H01",
+          "hits": [
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H02",
+          "hits": [
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H03",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H04",
+          "hits": [
+            "Museum.txt:4",
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H05",
+          "hits": [
+            "Community.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H06",
+          "hits": [
+            "Community.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H07",
+          "hits": [
+            "Community.txt:4"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H08",
+          "hits": [
+            "Community.txt:5"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H09",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H10",
+          "hits": [
+            "Community.txt:4"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H11",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fill",
+      "threshold": 0.45,
+      "supported_correct": 7,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5625,
+      "planned_invocations": 12,
+      "rows": [
+        {
+          "id": "H01",
+          "hits": [
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H02",
+          "hits": [
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H03",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H04",
+          "hits": [
+            "Museum.txt:4",
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H05",
+          "hits": [
+            "Community.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H06",
+          "hits": [
+            "Community.txt:6",
+            "Community.txt:3"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H07",
+          "hits": [
+            "Community.txt:4",
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H08",
+          "hits": [
+            "Community.txt:5"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H09",
+          "hits": [
+            "Museum.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H10",
+          "hits": [
+            "Community.txt:4"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H11",
+          "hits": [
+            "Community.txt:3"
+          ],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "threshold": 0.45,
+      "supported_correct": 6,
+      "supported_n": 8,
+      "strict_rejected": 1,
+      "unsupported_n": 4,
+      "balanced_score": 0.5,
+      "planned_invocations": 4,
+      "rows": [
+        {
+          "id": "H01",
+          "hits": [
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H02",
+          "hits": [
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H03",
+          "hits": [],
+          "correct": false,
+          "invoked": true
+        },
+        {
+          "id": "H04",
+          "hits": [
+            "Museum.txt:4",
+            "Museum.txt:2"
+          ],
+          "correct": true,
+          "invoked": true
+        },
+        {
+          "id": "H05",
+          "hits": [
+            "Community.txt:2"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H06",
+          "hits": [
+            "Community.txt:6"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H07",
+          "hits": [
+            "Community.txt:4",
+            "Museum.txt:1"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H08",
+          "hits": [
+            "Community.txt:5"
+          ],
+          "correct": true,
+          "invoked": false
+        },
+        {
+          "id": "H09",
+          "hits": [
+            "Museum.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H10",
+          "hits": [
+            "Community.txt:4"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H11",
+          "hits": [
+            "Community.txt:3"
+          ],
+          "correct": false,
+          "invoked": false
+        },
+        {
+          "id": "H12",
+          "hits": [],
+          "correct": true,
+          "invoked": true
+        }
+      ]
+    }
+  ],
+  "heldout_selected": {
+    "mode": "agreement",
+    "threshold": 0.55,
+    "supported_correct": 5,
+    "supported_n": 8,
+    "strict_rejected": 3,
+    "unsupported_n": 4,
+    "balanced_score": 0.6875,
+    "planned_invocations": 12,
+    "rows": [
+      {
+        "id": "H01",
+        "hits": [
+          "Museum.txt:1"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H02",
+        "hits": [],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "H03",
+        "hits": [],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "H04",
+        "hits": [
+          "Museum.txt:4"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H05",
+        "hits": [
+          "Community.txt:2"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H06",
+        "hits": [],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "H07",
+        "hits": [
+          "Community.txt:4"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H08",
+        "hits": [
+          "Community.txt:5"
+        ],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H09",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H10",
+        "hits": [
+          "Community.txt:4"
+        ],
+        "correct": false,
+        "invoked": true
+      },
+      {
+        "id": "H11",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      },
+      {
+        "id": "H12",
+        "hits": [],
+        "correct": true,
+        "invoked": true
+      }
+    ]
+  },
+  "development_raw": [
+    {
+      "id": "D01",
+      "query": "Where are harvest crates returned?",
+      "expected": "Orchard.txt:1",
+      "base": [
+        "Orchard.txt:1"
+      ],
+      "ranked": [
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.738554261786437
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.31628937963586545
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.2950391905822912
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.275138638898216
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.2681477389057722
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.22482398875400725
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.21029311497322578
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.20273788295334355
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.1890206217793584
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.184972483532106
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.16023912803910145
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.0960656474626723
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "query": "Who checks the watering equipment?",
+      "expected": "Orchard.txt:2",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.56500165147612
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.22434497836056397
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.1814142662455414
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.18001139667644375
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1720639039531958
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.16794653954143357
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.16588826843911636
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.16495328971986892
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.15460970961416381
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.13763348302904527
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.0915194629544035
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.0745545614719042
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "query": "Who is allowed to operate the electric pruning saw?",
+      "expected": "Orchard.txt:3",
+      "base": [
+        "Orchard.txt:3"
+      ],
+      "ranked": [
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.6532689844412594
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.2387393996055871
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.15643317013587762
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.15032941829634447
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.12267044002967753
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.11384761626652545
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.11193687013395875
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.07141347900108458
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.058534954399505554
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.05642454294339504
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.047447373215356164
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.0381885695225546
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "query": "What should I do with spoiled produce?",
+      "expected": "Orchard.txt:4",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.3779114745757822
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.361830659336619
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.27002044450346574
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.2272084081061596
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1452051263724037
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.14432102242798261
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.12620657720858203
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.10364760534763175
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.09082926903948668
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.09028565108947564
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.05537167498041863
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": -0.038660367025620396
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "query": "How many cartons can delivery vans carry?",
+      "expected": "Dispatch.txt:1",
+      "base": [
+        "Dispatch.txt:1"
+      ],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.7994911853734153
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.28419862596061907
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.2496485090911513
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.23324055705941937
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.20298348813451755
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.19687801203739763
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.12037829603201991
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.11419841592335123
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.10890826629414883
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.10101392496095411
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.09471771634135644
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.08176082971588952
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "query": "Who should I tell if parcel stickers are absent?",
+      "expected": "Dispatch.txt:2",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.4486588895759919
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.2778707499916637
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.25793493264666056
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.24096835190465932
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.23630962401908914
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.2125894247264368
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.20161724175060022
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.18557280467628523
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.1786071236691917
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.16212267586512363
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.11274285689355906
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.0478758119698587
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "query": "Where do drivers note distance travelled?",
+      "expected": "Dispatch.txt:3",
+      "base": [
+        "Dispatch.txt:3"
+      ],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.5731649160103928
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.2587765649633492
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.23333570013662205
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.13970276545278407
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.1351283529242176
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.10634877394328107
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.09791329123767765
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.09340542259362804
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.05401988494514744
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.016021712542357625
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.00656274717553099
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": -0.010884933686218717
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "query": "When is the weekly inventory count?",
+      "expected": "Dispatch.txt:6",
+      "base": [
+        "Dispatch.txt:6"
+      ],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.7207120549884112
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.3024744596284432
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.24968314363869243
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.23360009739892096
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.23075710289110657
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.174377147463643
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1662437726531389
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.16041044912969854
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.11739609918056099
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.11723554505983946
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.11037473865723839
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.108339105328429
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "query": "How much does a replacement pruning saw cost?",
+      "expected": null,
+      "base": [
+        "Orchard.txt:3"
+      ],
+      "ranked": [
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.4947444579426229
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.14138824305601494
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.12704456542464326
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.11742563691958222
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.10710564940378281
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.10115356093277578
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.09656585128605286
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.08674809904383729
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.06449042875378937
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.06445113850476798
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.05703567929097114
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": -0.02039646814363856
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "query": "What is the dispatch clerk's email address?",
+      "expected": null,
+      "base": [
+        "Dispatch.txt:2"
+      ],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.45671804456673715
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.44489300806527976
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.4101934332377779
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.33565508708687697
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.33259364000954306
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.25852982377710254
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.22076862908051875
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.18879768112286135
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.1887083533480717
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.17572799862944827
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.12490736167666437
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.11761687091785764
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "query": "Is the east gate accessible to wheelchairs?",
+      "expected": null,
+      "base": [
+        "Orchard.txt:5"
+      ],
+      "ranked": [
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.35472723241238147
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.14073931528188374
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.1244757891707599
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.12106823470252262
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.09907944750485409
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.05963922768772925
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.037566561563685166
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.0322867189298087
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.02429592671963562
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.019982682099274472
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": -0.04195841229571094
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": -0.06973127262291735
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "query": "What is the boiling point of mercury?",
+      "expected": null,
+      "base": [],
+      "ranked": [
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.18695961657591476
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.09005433721360717
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.06282056540265596
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.05947175115104718
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.058930162208419457
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.0532001886627485
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.030855977439124257
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": -0.0238976987446937
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": -0.030205898321237525
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": -0.06347456626687019
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": -0.07749861392164636
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": -0.0868014081719986
+        }
+      ]
+    }
+  ],
+  "heldout_raw": [
+    {
+      "id": "H01",
+      "query": "How should loaned paintings be wrapped?",
+      "expected": "Museum.txt:1",
+      "base": [
+        "Museum.txt:1"
+      ],
+      "ranked": [
+        {
+          "source": "Museum.txt:1",
+          "score": 0.7181355166872636
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.31979274091082543
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.21107208096766783
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.20811664085905773
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.16849331404328857
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.16182461069463777
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.12451467798737913
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.09624135387934818
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.0517375075282306
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.03445642417449894
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.02638503952986148
+        },
+        {
+          "source": "Community.txt:2",
+          "score": -0.09296766081106304
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "query": "Where can I pick up the means of unlocking the galleries?",
+      "expected": "Museum.txt:2",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Museum.txt:2",
+          "score": 0.519962946901422
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.35047196163131056
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.3429278306334006
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.3403893996413017
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.290387668017133
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.2894766546725215
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.21939980447779947
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.1629121565481955
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.14413102954378418
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.1387521072559489
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.1367837000870712
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.09372143770266644
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "query": "Where do pupils start their guided visit?",
+      "expected": "Museum.txt:3",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Museum.txt:3",
+          "score": 0.4363007273194884
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.3451085423846042
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.3347115331614364
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.24119132355023717
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.2370213661448322
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.2137930743373573
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.18379332868826465
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.1440741410949125
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.13232844715705455
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.007578733099754081
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.015660016760319195
+        },
+        {
+          "source": "Community.txt:3",
+          "score": -0.03148338245972414
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "query": "Who authorizes taking pictures of delicate old documents?",
+      "expected": "Museum.txt:4",
+      "base": [],
+      "ranked": [
+        {
+          "source": "Museum.txt:4",
+          "score": 0.6800719720807493
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.4646845430918124
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.44492412016476024
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.3477731636874629
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.23268160595687382
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.21590804573515443
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.20035340583662298
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.1889153536889405
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.15231432201235534
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.1405909211660416
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.0939937424649967
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.07597517381541319
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "query": "What is the seating capacity of the community hall?",
+      "expected": "Community.txt:2",
+      "base": [
+        "Community.txt:2"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:2",
+          "score": 0.7157770460059676
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.3353636161562853
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.3011188138149316
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.20531066663040384
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.18798409696519092
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.1403532228737212
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.13227486565880342
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.12077544202256983
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.10927344754155721
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.07992877993644561
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.025693982221763435
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.02237354030532879
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "query": "Who deals with faulty stitching equipment?",
+      "expected": "Community.txt:3",
+      "base": [
+        "Community.txt:6"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:3",
+          "score": 0.4889276196464326
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.25124924188266956
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.13481273308593572
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.13263299097995196
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.1133915643579329
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.1038875402946911
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.0913521341010336
+        },
+        {
+          "source": "Community.txt:5",
+          "score": -0.007205265971605618
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": -0.018875077740682613
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": -0.031463107779547736
+        },
+        {
+          "source": "Community.txt:2",
+          "score": -0.03526908182294923
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.03896564389314917
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "query": "What condition must donated food containers meet?",
+      "expected": "Community.txt:4",
+      "base": [
+        "Community.txt:4",
+        "Museum.txt:1"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:4",
+          "score": 0.5614292783090508
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.32660299559435524
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.25849916478911916
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.24037213046396977
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.17939077813096463
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.14800982716001326
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.14630761900030714
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.12804584998318788
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.09633922874732179
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.06175040393092911
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.059874524971667405
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.05711947699370623
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "query": "When does the reading club meet?",
+      "expected": "Community.txt:5",
+      "base": [
+        "Community.txt:5"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:5",
+          "score": 0.7635074502722269
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.4144013390474869
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.35877830318744486
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.3215762387667846
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.2836995235011373
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.2191597131710733
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.21849075577252078
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.18255211868177473
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.1581104845232917
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.1363621829240009
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.13626794456352126
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.12153456034040264
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "query": "What is the charge for a school tour?",
+      "expected": null,
+      "base": [
+        "Museum.txt:3"
+      ],
+      "ranked": [
+        {
+          "source": "Museum.txt:3",
+          "score": 0.39193007273299296
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.2568915280812263
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.24254160651943862
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.1826966861510132
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.16051419257255264
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.15230247902936028
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.146796310432802
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.12144541421276435
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.120672464265396
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.1140419628833419
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.07990341702995248
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.01286198461018652
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "query": "Can opened food donations be accepted on holidays?",
+      "expected": null,
+      "base": [
+        "Community.txt:4"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:4",
+          "score": 0.6287099998882402
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.20065871337147645
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.19763927071217835
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.15650057206232715
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.13773341260484964
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.13677057736359127
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.1284760406862116
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.1257979303590178
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.1026532498154756
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.09658847125449291
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.07693725896986435
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.061447586524285974
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "query": "What is the workshop technician's phone number?",
+      "expected": null,
+      "base": [
+        "Community.txt:3"
+      ],
+      "ranked": [
+        {
+          "source": "Community.txt:3",
+          "score": 0.44885959767025246
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.3322870935036851
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.3035163140555661
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.2964192838121291
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.26759191053938824
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.26265809145618785
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.20732037997091465
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.18587611342316646
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.18256459535033487
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.17577427262886383
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.1254484508830217
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.07153263177703031
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "query": "Who invented the telescope?",
+      "expected": null,
+      "base": [],
+      "ranked": [
+        {
+          "source": "Museum.txt:4",
+          "score": 0.21146909369982658
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.2058757954332477
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.16807302870664872
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.12700899944512692
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.11006875517054651
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.100046820613196
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.04814643419000057
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.04554658381908778
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.026322178401971104
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.011934228818739762
+        },
+        {
+          "source": "Community.txt:6",
+          "score": -0.044605788806418106
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.06574152883620561
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 1.460940539999683,
+  "source_sha256": {
+    "fresh31.json": "1fb63ad3736c99277367e4af30929a7565df13cadb72f82b765217e40747e451",
+    "plan31.js": "7d9d588ae39d4e9830c416fb4e49022e2a42a31d7268ebdc016213e00789e42f",
+    "optimize31.py": "509857eaf9b8691bc96892087e31588e3a43a98a60412967b97401ca350690ad",
+    "semantic.py": "21af2e0ec1d5817a0243ba2d29c8fd99f0ca70fd399267ce3ac8912f037afcde",
+    "document-engine.js": "3f41d235596e9e4708a83e55acc93c8a1e5cf4418eacd94da8654fe6416f96d1"
+  },
+  "limitations": [
+    "Developer-authored fictional corpora; no independent evaluation. Heldout corpus not used for selection.",
+    "Direct model embedding; no browser or HTTP timing. All query embeddings computed for comparison; invocation counts are counterfactual.",
+    "Source retrieval not answer accuracy; agreement is not proof of answerability. Thresholds are not calibrated probabilities."
+  ]
+}

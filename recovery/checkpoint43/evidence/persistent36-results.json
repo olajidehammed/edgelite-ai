@@ -1,0 +1,1934 @@
+{
+  "mode": "REAL_BROWSER_PERSISTENT_WASM",
+  "asset_manifest": {
+    "cache": "imoveyra-persistent36-ff1bea85041cd91c70c960cf",
+    "revision": "cb3d680149bf9a3209564e1b27ab3bb355b65707",
+    "files": {
+      "vendor/transformers.min.js": {
+        "bytes": 888173,
+        "sha256": "aa5002b70e789798da263f5f99c62bd3e8fcd0c119258a493c40c180648365fa"
+      },
+      "vendor/ort-wasm-simd-threaded.jsep.mjs": {
+        "bytes": 44484,
+        "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9"
+      },
+      "vendor/LICENSE.txt": {
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "vendor/ort-wasm-simd-threaded.jsep.wasm": {
+        "bytes": 21596019,
+        "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39"
+      },
+      "models/minilm/tokenizer_config.json": {
+        "bytes": 366,
+        "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+      },
+      "models/minilm/config.json": {
+        "bytes": 650,
+        "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7"
+      },
+      "models/minilm/tokenizer.json": {
+        "bytes": 711661,
+        "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+      },
+      "models/minilm/onnx/model_quantized.onnx": {
+        "bytes": 22972370,
+        "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+      },
+      "index.html": {
+        "bytes": 720,
+        "sha256": "2d55ea2e72b27e382c0ba88c2979a61d8572e2bd81f21bdaddefe4bb83b26cbb"
+      },
+      "install.mjs": {
+        "bytes": 1834,
+        "sha256": "8faba6c9cc16ba55524b878b7b31b1298eace009c1e1b27e4395cce0810a8567"
+      },
+      "lab.mjs": {
+        "bytes": 1814,
+        "sha256": "3a059294be3d29fbfe90e947ddb5bb487d4366f533893e22d37fb29d42279c1f"
+      },
+      "ranking.mjs": {
+        "bytes": 2129,
+        "sha256": "de438f0626cb58c19c7534a3c76cf02689b602cf105f96fbfb39aa2b0d3a99a5"
+      }
+    },
+    "cached_asset_bytes": 46231578,
+    "reused": [
+      "vendor/transformers.min.js",
+      "vendor/ort-wasm-simd-threaded.jsep.mjs",
+      "vendor/LICENSE.txt",
+      "vendor/ort-wasm-simd-threaded.jsep.wasm",
+      "models/minilm/tokenizer_config.json",
+      "models/minilm/config.json",
+      "models/minilm/tokenizer.json",
+      "models/minilm/onnx/model_quantized.onnx"
+    ],
+    "downloaded": [],
+    "worker": {
+      "bytes": 3203,
+      "sha256": "170bfee2fe74ab1323a33afe71c9063ee4d4034cb2f3739aba12994199eea288"
+    }
+  },
+  "installation_ms": 1379.4655940000666,
+  "install": {
+    "controlled": true,
+    "persisted": false,
+    "estimate": {
+      "quota": 69394914508,
+      "usage": 46248323,
+      "usageDetails": {
+        "caches": 46245120,
+        "serviceWorkerRegistrations": 3203
+      }
+    }
+  },
+  "before_restart": {
+    "entries": 12,
+    "bytes": 46231578,
+    "controlled": true,
+    "storage": {
+      "quota": 69394914508,
+      "usage": 46248323,
+      "usageDetails": {
+        "caches": 46245120,
+        "serviceWorkerRegistrations": 3203
+      }
+    },
+    "persisted": false
+  },
+  "after_restart": {
+    "entries": 12,
+    "bytes": 46231578,
+    "controlled": true,
+    "storage": {
+      "quota": 69394914508,
+      "usage": 47354755,
+      "usageDetails": {
+        "caches": 47351552,
+        "serviceWorkerRegistrations": 3203
+      }
+    },
+    "persisted": false
+  },
+  "server_stopped_before_relaunch": true,
+  "relaunch_from_service_worker": true,
+  "relaunch_ms": 398.5969360001036,
+  "offline_initialization_ms": 5104.399999999441,
+  "fresh_profile_negative_control": true,
+  "offline_page_requests": [
+    {
+      "url": "http://127.0.0.1:39899/",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/install.mjs",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/lab.mjs",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/vendor/transformers.min.js",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/ranking.mjs",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/models/minilm/tokenizer.json",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/models/minilm/tokenizer_config.json",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/models/minilm/config.json",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/models/minilm/onnx/model_quantized.onnx",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/vendor/ort-wasm-simd-threaded.jsep.mjs",
+      "service_worker": null
+    },
+    {
+      "url": "http://127.0.0.1:39899/vendor/ort-wasm-simd-threaded.jsep.wasm",
+      "service_worker": null
+    }
+  ],
+  "external_request_events": [],
+  "page_errors": [],
+  "summary": {
+    "development": {
+      "supported_correct": 7,
+      "supported_n": 8,
+      "strict_rejected": 2,
+      "unsupported_n": 4,
+      "median_ms": 126.6000000005588
+    },
+    "heldout": {
+      "supported_correct": 8,
+      "supported_n": 8,
+      "strict_rejected": 2,
+      "unsupported_n": 4,
+      "median_ms": 35.89999999990687
+    }
+  },
+  "rows": [
+    {
+      "split": "development",
+      "id": "D01",
+      "expected": "Orchard.txt:1",
+      "hits": [
+        "Orchard.txt:1"
+      ],
+      "correct": true,
+      "elapsed_ms": 3673.5999999996275,
+      "embedded_inputs": 13,
+      "ranked": [
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.7306503224492644,
+          "related": true
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.3730339402009399,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.29271593853740974,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.2636016387938677,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.24676946331188898,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.22305318939739563,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.2134370836647559,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.15484846659476795,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.10115626993223698,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.09915375337709621,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.058879326966088705,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.026806300345464596,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D02",
+      "expected": "Orchard.txt:2",
+      "hits": [
+        "Orchard.txt:2"
+      ],
+      "correct": true,
+      "elapsed_ms": 163.80000000074506,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.5987121994525704,
+          "related": true
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.25977669626620864,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.1948805122767771,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.1767803822632349,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.16425102693762741,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.16062599575433661,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.1549605160221761,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1509160393766669,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.14930377024151534,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.14401354294802973,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.08489348338582181,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.06593215557664481,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D03",
+      "expected": "Orchard.txt:3",
+      "hits": [
+        "Orchard.txt:3"
+      ],
+      "correct": true,
+      "elapsed_ms": 241.8999999994412,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.7405102589995416,
+          "related": true
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.22402078484823162,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.12659942301803423,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.09187916335485004,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.08213222816133739,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.0788838162975701,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.06421058256466408,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.05683084154589281,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.05629352148906313,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.05203935021874604,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.03421757828051747,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": -0.008062798629688495,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D04",
+      "expected": "Orchard.txt:4",
+      "hits": [],
+      "correct": false,
+      "elapsed_ms": 255.1000000005588,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.4286848294432467,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.3435798409204519,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.3059540417424502,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1761928112584986,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.16240118692469488,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.16007811182634196,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.10661661718706868,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.09810228643278358,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.05816487570772043,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.023336074241513443,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.0023576366148080037,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": -0.07957424977247538,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D05",
+      "expected": "Dispatch.txt:1",
+      "hits": [
+        "Dispatch.txt:1"
+      ],
+      "correct": true,
+      "elapsed_ms": 111.5,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.8949926179962231,
+          "related": true
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.2833321700392496,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.2626419003269621,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.25648581735348397,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.21283215019167356,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.2055472728179069,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.12512411456726674,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.09830812406268231,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.098285447400936,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.07833378227489915,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.0736440233494487,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.06689012726412573,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D06",
+      "expected": "Dispatch.txt:2",
+      "hits": [
+        "Dispatch.txt:2"
+      ],
+      "correct": true,
+      "elapsed_ms": 124.20000000018626,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.5106848981393068,
+          "related": true
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.24831843227416914,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.2370275768236889,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.21680700488157958,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.20377376256377985,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.16284729351853597,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.16268173300874833,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.16051972803027778,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.1469291700407768,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.10657187950534623,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.057877395746912655,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.012690715817848097,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D07",
+      "expected": "Dispatch.txt:3",
+      "hits": [
+        "Dispatch.txt:3"
+      ],
+      "correct": true,
+      "elapsed_ms": 76.20000000018626,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.6199597088052738,
+          "related": true
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.28776014478827805,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.20253678017585544,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.14254399903719084,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.10957018919433853,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.04767604170962299,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.0336905764921874,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.023193911306007734,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.02090179896415882,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.015362888820882858,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": -0.029380226468428364,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": -0.04755393461122448,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D08",
+      "expected": "Dispatch.txt:6",
+      "hits": [
+        "Dispatch.txt:6"
+      ],
+      "correct": true,
+      "elapsed_ms": 122.20000000018626,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.8755160105844922,
+          "related": true
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.2869235350544552,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.265664403003198,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.24971482339985646,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.2243755177184819,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.15111707863297222,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.1421831650641263,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.12780923712154255,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.12162642368958249,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.12005975078522296,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.10364957235947408,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.05201646622540993,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D09",
+      "expected": null,
+      "hits": [
+        "Orchard.txt:3"
+      ],
+      "correct": false,
+      "elapsed_ms": 161.70000000018626,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.46148194590827085,
+          "related": true
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.13767895821458817,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.13414198318034817,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.10996527538651987,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.10154576648872475,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.09884307928811698,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.06786492329122218,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.04844844567510247,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.03811047667205952,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.03416451857592844,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.030978507234817543,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": -0.06656311769491718,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D10",
+      "expected": null,
+      "hits": [],
+      "correct": true,
+      "elapsed_ms": 127.30000000074506,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.40435643697009643,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.21783550027653656,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.19157244970614834,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.178143757317805,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.16337698819149052,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.14729326646043764,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": 0.11331824372213316,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.10691242773817226,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.08559859527105576,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.07112431692262493,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.06071338245282541,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.0542087373672425,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D11",
+      "expected": null,
+      "hits": [
+        "Orchard.txt:5"
+      ],
+      "correct": false,
+      "elapsed_ms": 125.90000000037253,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Orchard.txt:5",
+          "score": 0.5361422268203456,
+          "related": true
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.1738848153854635,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": 0.15258492038839638,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.13709810029900524,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.10236698665100315,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": 0.06031488779143145,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.04971261165281042,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": 0.038750997881543375,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.03474933483228243,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.026903844285216274,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:4",
+          "score": -0.025604997623949806,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": -0.04108820974506931,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "development",
+      "id": "D12",
+      "expected": null,
+      "hits": [],
+      "correct": true,
+      "elapsed_ms": 120.20000000018626,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Dispatch.txt:4",
+          "score": 0.255995479846118,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:4",
+          "score": 0.08426577241126194,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:1",
+          "score": 0.05747714341207473,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:3",
+          "score": 0.016284739935228908,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:2",
+          "score": 0.006494337056235706,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:6",
+          "score": 0.003930393905450254,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:1",
+          "score": 0.0018541097818536708,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:5",
+          "score": -0.012249489150154313,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:3",
+          "score": -0.01755101350231846,
+          "related": false
+        },
+        {
+          "source": "Orchard.txt:5",
+          "score": -0.021129750600068574,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:2",
+          "score": -0.05073259076420501,
+          "related": false
+        },
+        {
+          "source": "Dispatch.txt:6",
+          "score": -0.0536706432100537,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H01",
+      "expected": "Museum.txt:1",
+      "hits": [
+        "Museum.txt:1"
+      ],
+      "correct": true,
+      "elapsed_ms": 958.4000000003725,
+      "embedded_inputs": 13,
+      "ranked": [
+        {
+          "source": "Museum.txt:1",
+          "score": 0.792975033545884,
+          "related": true
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.29964429942104415,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.2102351637674945,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.20199947474689395,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.20065220933605016,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.19507303350227823,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.1625261070003791,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.10880803824116893,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.07268413556977898,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.053261126708743715,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.047067817845930754,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": -0.04716428783627208,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H02",
+      "expected": "Museum.txt:2",
+      "hits": [
+        "Museum.txt:2"
+      ],
+      "correct": true,
+      "elapsed_ms": 65.40000000037253,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Museum.txt:2",
+          "score": 0.5788910325703457,
+          "related": true
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.2952598764153295,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.2763668280580531,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.27487865233470093,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.23201565570241683,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.2238667888797025,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.17486834711347865,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.1660416610399103,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.1545655937149819,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.1527268922452345,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.1323970618824914,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.08151847031236474,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H03",
+      "expected": "Museum.txt:3",
+      "hits": [
+        "Museum.txt:3"
+      ],
+      "correct": true,
+      "elapsed_ms": 41.299999999813735,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Museum.txt:3",
+          "score": 0.5191665364142054,
+          "related": true
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.3898500741378994,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.3692199355980075,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.2490919106389683,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.22257005295954693,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.20876797714659012,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.180128421768718,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.10939453598585445,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.10412209235251367,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": -0.01721179417119622,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": -0.04368115645654056,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.057360643976347346,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H04",
+      "expected": "Museum.txt:4",
+      "hits": [
+        "Museum.txt:4"
+      ],
+      "correct": true,
+      "elapsed_ms": 38.299999999813735,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Museum.txt:4",
+          "score": 0.66449523371468,
+          "related": true
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.3966826027581199,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.3963547841254919,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.2332196473755849,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.1505823432474172,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.15004863555526393,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.10939594445312202,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.10083258824620484,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.07178266070906757,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.07118203539473603,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.04235966769631762,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 3.244406528852249e-05,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H05",
+      "expected": "Community.txt:2",
+      "hits": [
+        "Community.txt:2"
+      ],
+      "correct": true,
+      "elapsed_ms": 35.40000000037253,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:2",
+          "score": 0.7623572448494501,
+          "related": true
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.29011665600497966,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.26039452933925966,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.19623191618716937,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.15239923490079652,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.11980161731368272,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.06447429756674375,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.008789051594910228,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": -0.000599650583920839,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.001778454429112581,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": -0.03444746917468274,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": -0.04482792538294256,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H06",
+      "expected": "Community.txt:3",
+      "hits": [
+        "Community.txt:3"
+      ],
+      "correct": true,
+      "elapsed_ms": 66.59999999962747,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:3",
+          "score": 0.5571272825026173,
+          "related": true
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.27814974255910024,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.1498026179206626,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.14161150594959257,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.12998582822826482,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.11960271069440041,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.09621930693657625,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": -0.005496365171886956,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": -0.018772001813638355,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": -0.04279422043849585,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.06676359365668151,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": -0.09714069749401126,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H07",
+      "expected": "Community.txt:4",
+      "hits": [
+        "Community.txt:4"
+      ],
+      "correct": true,
+      "elapsed_ms": 28.700000000186265,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:4",
+          "score": 0.6429879196747085,
+          "related": true
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.3442852929436223,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.28104743475481814,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.23787744541913639,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.2301950782058341,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.14246396972605002,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.13162166752925486,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.10483225336924161,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.0798582676657048,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.04484350516468504,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.04279682265555959,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.030128393155309845,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H08",
+      "expected": "Community.txt:5",
+      "hits": [
+        "Community.txt:5"
+      ],
+      "correct": true,
+      "elapsed_ms": 26.899999999441206,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:5",
+          "score": 0.8393822082024852,
+          "related": true
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.35206289377806926,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.31535124299327594,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.3023607482373724,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.19615275704072377,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.18908027721772017,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.10924197076785477,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.10092393543986475,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.09205210295038893,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.06823677328911888,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.056294988880429,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.022717861445662818,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H09",
+      "expected": null,
+      "hits": [
+        "Museum.txt:3"
+      ],
+      "correct": false,
+      "elapsed_ms": 34.59999999962747,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Museum.txt:3",
+          "score": 0.47668548487413553,
+          "related": true
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.2632588911352553,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.19134715003882652,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.18825810429847953,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.1504810759960688,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.11377293965785146,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.08754657812724773,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.08225074496581512,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": 0.076649364880219,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.05702536414997356,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.008297581312155664,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": -0.022308245337447727,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H10",
+      "expected": null,
+      "hits": [
+        "Community.txt:4"
+      ],
+      "correct": false,
+      "elapsed_ms": 33.799999999813735,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:4",
+          "score": 0.6716738907419642,
+          "related": true
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": 0.1873075440866662,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.1720119646063907,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.16117225257737122,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.15985609839488538,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.11864067193739324,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.10954051639785391,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.09810024247470531,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.07102473063381108,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.05987226560210312,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.052622334229106865,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.04765427328350973,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H11",
+      "expected": null,
+      "hits": [],
+      "correct": true,
+      "elapsed_ms": 36.39999999944121,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Community.txt:3",
+          "score": 0.44192563128219897,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.2714128306824359,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.20616670820594651,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.17620146041777507,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": 0.17258173208480806,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.13705711081591096,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.11855828555281202,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.0929314170572128,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.08368308300486181,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:4",
+          "score": 0.08043632520655837,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": -0.005087360721008358,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.035200172475175845,
+          "related": false
+        }
+      ]
+    },
+    {
+      "split": "heldout",
+      "id": "H12",
+      "expected": null,
+      "hits": [],
+      "correct": true,
+      "elapsed_ms": 26.09999999962747,
+      "embedded_inputs": 1,
+      "ranked": [
+        {
+          "source": "Museum.txt:4",
+          "score": 0.19217886995166222,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:3",
+          "score": 0.16828192495976657,
+          "related": false
+        },
+        {
+          "source": "Community.txt:3",
+          "score": 0.15474773288888263,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:2",
+          "score": 0.09948408285318401,
+          "related": false
+        },
+        {
+          "source": "Community.txt:1",
+          "score": 0.07143425889147516,
+          "related": false
+        },
+        {
+          "source": "Community.txt:5",
+          "score": 0.047276707111124874,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:5",
+          "score": 0.04247264282376226,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:6",
+          "score": 0.020281887149483056,
+          "related": false
+        },
+        {
+          "source": "Community.txt:2",
+          "score": 0.01943367448647282,
+          "related": false
+        },
+        {
+          "source": "Museum.txt:1",
+          "score": -0.03920321549067649,
+          "related": false
+        },
+        {
+          "source": "Community.txt:6",
+          "score": -0.04262013433418676,
+          "related": false
+        },
+        {
+          "source": "Community.txt:4",
+          "score": -0.05521073386944659,
+          "related": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Same Linux browser profile, not physical Android or OS reboot.",
+    "Same 24 developer-authored questions as Browser34.",
+    "Browser request events may include locally served assets; no local server running.",
+    "Storage persistence flag is not an eviction guarantee.",
+    "No full production app integration or RAM/energy measurements."
+  ]
+}
