@@ -22,7 +22,7 @@ Do not treat local, simulated browser or synthetic results as independent field 
 
 ## Maintenance backlog
 
-- Inventory exact source and recovery assets; resolve first-party license and upstream notices.
+- Inventory exact pilot source and recovery assets; extend the baseline license review and verify upstream notices.
 - Make pilot builds reproducible from versioned source and pinned dependencies.
 - Extend CI to cover pilot components, service-worker offline behavior and regression cases.
 - Introduce dependency and security review; verify safe document handling and cache boundaries.

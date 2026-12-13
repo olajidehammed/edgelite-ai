@@ -1,6 +1,6 @@
 # Third-party dependency and licensing inventory (draft)
 
-This is an inventory, not a completed license audit or legal opinion. No project-wide open-source license selected. Verify exact upstream license files and notices at the pinned revision before distributing anything.
+This is an inventory, not a completed license audit or legal opinion. The first-party baseline is now MIT-licensed; see [license scope](LICENSE_SCOPE.md). Pilot and archive review remains pending. Verify exact upstream license files and notices at the pinned revision before distributing anything.
 
 | Component | Role | Upstream |
 | --- | --- | --- |
@@ -13,4 +13,4 @@ This is an inventory, not a completed license audit or legal opinion. No project
 | NumPy | Numeric computation | https://github.com/numpy/numpy |
 | Node.js | Development and test runtime | https://github.com/nodejs/node |
 
-Model assets are not redistributed in recovery source. Preserve exact model revision, checksums and third-party notices. Obtain permission for real customer knowledge packs. Record source provenance, version, rights and consent. Verify any generated code for licensing concerns and security before commercial use. The EdgeLite working name is not trademark cleared.
+The baseline does not bundle model assets. Recovery archives have not all been inspected for embedded assets or notices. Preserve exact model revision, checksums and third-party notices. Obtain permission for real customer knowledge packs. Record source provenance, version, rights and consent. Verify any generated code for licensing concerns and security before commercial use. The EdgeLite working name is not trademark cleared.

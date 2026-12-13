@@ -1,6 +1,6 @@
 # Contributing and feedback
 
-Imoveyra is an early-stage, publicly viewable engineering project. Project-wide open-source licensing is not yet settled; do not assume permission to redistribute the repository or submit code contributions under an unspecified license. Bug reports, documentation feedback and reproducibility observations are welcome through [GitHub Issues](https://github.com/olajidehammed/edgelite-ai/issues). Coordinate code contributions with the maintainer after licensing is clarified.
+Imoveyra is an early-stage project. The first-party baseline is available under [MIT](LICENSE); review [license scope](LICENSE_SCOPE.md) before using archives or pilot artifacts. Bug reports, documentation feedback and reproducibility observations are welcome through [GitHub Issues](https://github.com/olajidehammed/edgelite-ai/issues). Baseline pull requests must contain only material the contributor has permission to submit under MIT, with third-party notices preserved. Coordinate pilot contributions with the maintainer while pilot licensing is reviewed.
 
 ## Useful reports
 

@@ -6,7 +6,7 @@ Imoveyra explores how much useful, verifiable computation can be delivered per m
 
 [Technical beta](https://broad-dew-a76c.olajidehammed74.workers.dev/) · [Active development branch](https://github.com/olajidehammed/edgelite-ai/tree/v0.4-pilot) · [CI history](https://github.com/olajidehammed/edgelite-ai/actions) · [Maintenance guide](MAINTAINERS.md) · [Report an issue](https://github.com/olajidehammed/edgelite-ai/issues)
 
-**Status:** early engineering research and pilot development, not a production or independently validated system. Publicly viewable source; project-wide open-source licensing is pending. See [licensing inventory](THIRD_PARTY_LICENSES.md).
+**Status:** early engineering research and pilot development, not a production or independently validated system. The first-party baseline is open source under [MIT](LICENSE). Newer pilot artifacts and historical archives require separate review; see [license scope](LICENSE_SCOPE.md) and [third-party inventory](THIRD_PARTY_LICENSES.md).
 
 ## What is available today
 
@@ -34,7 +34,7 @@ Open `index.html` in a modern browser. The baseline needs no model downloads or 
 
 ## Maintenance and priorities
 
-Founder and primary maintainer: [Olajide Hammed Abolade](https://github.com/olajidehammed). Near-term work focuses on regression testing, reproducible releases, offline restart and resource measurements, review of dependency licenses and security, and independent user evaluation. See [MAINTAINERS.md](MAINTAINERS.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+Founder and primary maintainer: [Olajide Hammed Abolade](https://github.com/olajidehammed). Near-term work focuses on regression testing, reproducible releases, offline restart and resource measurements, review of pilot dependency licenses and security, and independent user evaluation. See [MAINTAINERS.md](MAINTAINERS.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 GitHub Actions has recorded successful engine-test runs on the pilot branch, including [this run](https://github.com/olajidehammed/edgelite-ai/actions/runs/48901690225). These runs do not validate every experimental component. AI coding assistance is used; tests and human maintainer review remain important.
 
@@ -73,7 +73,7 @@ The 28-case synthetic development benchmark contains 21 answerable and seven una
 ## Bug reporting and next gate
 Record version, device/OS/browser, connection state, reproducible steps, expected and actual result. Exclude private data. Add a regression test, fix on a branch, run tests, rebuild HTML. Next: recruit a potential user, obtain an authorized pack and independently labeled questions; measure retrieval accuracy, false matches, memory, latency and battery on physical devices. Then assess a small licensed embedding or generative model against this baseline. Do not claim AI superiority without evidence.
 
-Working name is not trademark cleared; no license selected. At that checkpoint, private visibility was recommended pending licensing; the repository is now public, but licensing remains unresolved.
+Working name is not trademark cleared; no license selected. At that checkpoint, private visibility was recommended pending licensing; the first-party baseline is now MIT-licensed (see license scope).
 
 # v0.3 — experimental local model integration
 
